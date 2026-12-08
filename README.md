@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1970-last-day-where-you-can-still-cross](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2050-parallel-courses-iii](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2050-parallel-courses-iii) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
+| [2256-minimum-average-difference](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2256-minimum-average-difference) |
 | [2258-escape-the-spreading-fire](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2258-escape-the-spreading-fire) |
 | [2271-maximum-white-tiles-covered-by-a-carpet](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2271-maximum-white-tiles-covered-by-a-carpet) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
@@ -614,6 +615,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [2256-minimum-average-difference](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2256-minimum-average-difference) |
 | [2271-maximum-white-tiles-covered-by-a-carpet](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2271-maximum-white-tiles-covered-by-a-carpet) |
 | [3599-partition-array-to-minimize-xor](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3599-partition-array-to-minimize-xor) |
 <!---LeetCode Topics End-->
