@@ -306,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2514-count-anagrams](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2514-count-anagrams) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3983-subsequence-after-one-replacement](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -400,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0042-trapping-rain-water) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2503-maximum-number-of-points-from-grid-queries) |
+| [3983-subsequence-after-one-replacement](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
