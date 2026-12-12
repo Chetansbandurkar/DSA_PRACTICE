@@ -28,7 +28,7 @@ public:
             deg[it[1]]--;
         }
 
-        int startNode = pairs[0][0];
+        int startNode = pairs[0][0];// why we already assing this ? 
         for (auto it : deg) {
             if (it.second == 1) {
                 startNode = it.first;
