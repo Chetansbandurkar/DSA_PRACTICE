@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2411-smallest-subarrays-with-maximum-bitwise-or) |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2503-maximum-number-of-points-from-grid-queries) |
 | [2577-minimum-time-to-visit-a-cell-in-a-grid](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2577-minimum-time-to-visit-a-cell-in-a-grid) |
+| [2831-find-the-longest-equal-subarray](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2831-find-the-longest-equal-subarray) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2514-count-anagrams](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2514-count-anagrams) |
+| [2831-find-the-longest-equal-subarray](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2831-find-the-longest-equal-subarray) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2258-escape-the-spreading-fire](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2258-escape-the-spreading-fire) |
 | [2271-maximum-white-tiles-covered-by-a-carpet](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2271-maximum-white-tiles-covered-by-a-carpet) |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2411-smallest-subarrays-with-maximum-bitwise-or) |
+| [2831-find-the-longest-equal-subarray](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2831-find-the-longest-equal-subarray) |
 | [3419-minimize-the-maximum-edge-weight-of-graph](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3419-minimize-the-maximum-edge-weight-of-graph) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3608-minimum-time-for-k-connected-components](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3608-minimum-time-for-k-connected-components) |
@@ -556,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2271-maximum-white-tiles-covered-by-a-carpet](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2271-maximum-white-tiles-covered-by-a-carpet) |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2411-smallest-subarrays-with-maximum-bitwise-or) |
+| [2831-find-the-longest-equal-subarray](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2831-find-the-longest-equal-subarray) |
 ## Bracket Sequences
 |  |
 | ------- |
