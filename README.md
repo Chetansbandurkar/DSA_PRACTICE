@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1584-min-cost-to-connect-all-points](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/1584-min-cost-to-connect-all-points) |
 | [1627-graph-connectivity-with-threshold](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/1627-graph-connectivity-with-threshold) |
 | [1631-path-with-minimum-effort](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/1631-path-with-minimum-effort) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2050-parallel-courses-iii](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2050-parallel-courses-iii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2097-valid-arrangement-of-pairs) |
@@ -516,12 +517,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0042-trapping-rain-water) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
 | [3676-count-bowl-subarrays](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3676-count-bowl-subarrays) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0042-trapping-rain-water) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
 | [3676-count-bowl-subarrays](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3676-count-bowl-subarrays) |
 ## Manacher
