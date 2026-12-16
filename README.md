@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3620-network-recovery-pathways](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3620-network-recovery-pathways) |
 | [3676-count-bowl-subarrays](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3676-count-bowl-subarrays) |
 | [3695-maximize-alternating-sum-using-swaps](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3695-maximize-alternating-sum-using-swaps) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2858-minimum-edge-reversals-so-every-node-is-reachable](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/2858-minimum-edge-reversals-so-every-node-is-reachable) |
 | [3599-partition-array-to-minimize-xor](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3599-partition-array-to-minimize-xor) |
 | [3620-network-recovery-pathways](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3620-network-recovery-pathways) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Topological Sort
 |  |
 | ------- |
