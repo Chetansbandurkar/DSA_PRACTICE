@@ -1,9 +1,7 @@
 class MinStack {
 public:
 vector<pair<int,int>>st;
-    MinStack() {
-        
-    }    
+ 
     void push(int val) {
         if(st.empty()){
             st.push_back({val,val});
