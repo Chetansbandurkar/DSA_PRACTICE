@@ -330,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0022-generate-parentheses) |
+| [0052-n-queens-ii](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0052-n-queens-ii) |
 | [0140-word-break-ii](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0212-word-search-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0301-remove-invalid-parentheses) |
@@ -687,4 +688,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0980-unique-paths-iii](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0980-unique-paths-iii) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
