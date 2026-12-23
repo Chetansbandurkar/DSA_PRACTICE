@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0056-merge-intervals) |
 | [0064-minimum-path-sum](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0064-minimum-path-sum) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0140-word-break-ii](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0212-word-search-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0215-kth-largest-element-in-an-array) |
@@ -541,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0155-min-stack) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
@@ -549,6 +551,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0084-largest-rectangle-in-histogram) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
 | [3676-count-bowl-subarrays](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/3676-count-bowl-subarrays) |
@@ -692,4 +695,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0052-n-queens-ii) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Chetansbandurkar/DSA_PRACTICE/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
